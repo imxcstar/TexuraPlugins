@@ -4,28 +4,28 @@
     {
       "id": "ai.texura.agent",
       "name": "Texura Agent",
-      "version": "1.0.0+20261226.1108",
+      "version": "1.0.0+20261226.1703",
       "description": "",
       "author": "",
       "packages": {
         "linux-arm64": {
-          "sha256": "468b6314b5d700073a288c231eafe4b7c741f3b69dfe764b8558b43af4d5b11e",
+          "sha256": "985b47f6ce2b2f3c4b76dda68c983eefaa2bd160a5f46ccaccc3894580e40ad2",
           "path": "packages/linux-arm64/ai.texura.agent.texuraplugin"
         },
         "linux-x64": {
-          "sha256": "2f49b27905da2013653ad9c60dcb41df9a33f1ff8c4e2f1c870e712b1b053cc1",
+          "sha256": "3950f009437d6afcdff9c0bb5e4d1ddbec89bb2887ccadd2547f9f83f75fdef4",
           "path": "packages/linux-x64/ai.texura.agent.texuraplugin"
         },
         "osx-arm64": {
-          "sha256": "e52948c39a04ae2c0e3c5d8ad7135f3ceae699e74c6ddb323466ad958d4fe3b7",
+          "sha256": "a5450828bd06f484b7781dacc7c202485259d0b671838e3bb0592cc593de6533",
           "path": "packages/osx-arm64/ai.texura.agent.texuraplugin"
         },
         "osx-x64": {
-          "sha256": "53a8f9a8e5ffbbace085834ce2ffff6e058438a6dcb34a01e07afabc57dc9dfa",
+          "sha256": "1c41c05b3c9cd44289f520bce37028c73acd6eca00e7b6443af54e2d5ce82617",
           "path": "packages/osx-x64/ai.texura.agent.texuraplugin"
         },
         "win-x64": {
-          "sha256": "afd2e93668c613e7497dd350d15c773902aef401c4c8de72d1c26c46244f883b",
+          "sha256": "b958ce74b182b69ad304244127f60ed475fd27d8515aa639e0777a8af3e8c8e6",
           "path": "packages/win-x64/ai.texura.agent.texuraplugin"
         }
       }
@@ -33,32 +33,32 @@
     {
       "id": "ai.texura.agent-telemetry",
       "name": "Agent 执行遥测",
-      "version": "1.5.0+20261226.1108",
+      "version": "1.5.0+20261226.1703",
       "description": "",
       "author": "",
       "packages": {
         "browser": {
-          "sha256": "209f3df854b8e86fd9497c0397647dca041d8ca99228f2f067b61585ad3e1279",
+          "sha256": "370d049f1659e5f9562326539b9c9d8ecd6053f416e07c6385c29e3bef155025",
           "path": "packages/browser/ai.texura.agent-telemetry.texuraplugin"
         },
         "linux-arm64": {
-          "sha256": "ded9a21a0a6fda60eafdc3777f353cef21b9ffaf472a3adcea41d4c1a0b7c311",
+          "sha256": "2ab3f949b6285edf84fb58336244c00481e51177e876ed7d19f351e8b0343b6c",
           "path": "packages/linux-arm64/ai.texura.agent-telemetry.texuraplugin"
         },
         "linux-x64": {
-          "sha256": "fbcd3f91dca6b7d34d0586cbf7187f6c68d628127e90320c88fbe6469c6609b7",
+          "sha256": "e5425318bceb64e6cb0a3c62dfbd30744b95b54699e1879ae622f0d0fdcd4c57",
           "path": "packages/linux-x64/ai.texura.agent-telemetry.texuraplugin"
         },
         "osx-arm64": {
-          "sha256": "5db650f042ce701e2d74e2f585034915a5d03e3a40f89a6843ab416edfacf088",
+          "sha256": "162101abf75fe5cdd5c320f84ac9a8189a31afe55cdde548db17f1fd36ac67f9",
           "path": "packages/osx-arm64/ai.texura.agent-telemetry.texuraplugin"
         },
         "osx-x64": {
-          "sha256": "d6b3be6987edc0ad155c32e8e98eda5da5fe49bbbde663ec103fb71be232fe38",
+          "sha256": "a6cad395b4d668113fe21478b5fc9b37642e46daa10dd69c753fbbebc2c2ebd4",
           "path": "packages/osx-x64/ai.texura.agent-telemetry.texuraplugin"
         },
         "win-x64": {
-          "sha256": "667cd6e83b38c223709b75c5df0c5bc9385ae63ba6f4ed308a89e051d40caf70",
+          "sha256": "9ca531e8573119c2a7edbe3a361a990da965830f612f012dcc8d4a75fea84af1",
           "path": "packages/win-x64/ai.texura.agent-telemetry.texuraplugin"
         }
       }
@@ -66,28 +66,28 @@
     {
       "id": "ai.texura.agents-md",
       "name": "AGENTS.md 指令",
-      "version": "1.0.2+20261111.113800",
+      "version": "1.0.2+20261226.1703",
       "description": "",
       "author": "",
       "packages": {
         "linux-arm64": {
-          "sha256": "2c00ab7c5e708263bb8fa0d62db12b7754fab760b40bcd21161c3b0cba496f39",
+          "sha256": "4ed228e223361fb27571bbbc92e3a28e527089ad3f5338f30c26e590f4aeb452",
           "path": "packages/linux-arm64/ai.texura.agents-md.texuraplugin"
         },
         "linux-x64": {
-          "sha256": "9b2ae3f7efb42a982b8fe1464eeb6fef25a9dc20fb70328f8232eabfeca673b5",
+          "sha256": "933126f26ac0b35c6d6d27f89fb0043c2e1f443f0906977a69afb12f3ff66f31",
           "path": "packages/linux-x64/ai.texura.agents-md.texuraplugin"
         },
         "osx-arm64": {
-          "sha256": "88043c9d5b3722f8bc0d81c7d806937d4a22c04c15c0c55541ad97192161ff9e",
+          "sha256": "a725272568691aa23814cbb5b4dec9250b760042a570af368da90b1a62fb0ec8",
           "path": "packages/osx-arm64/ai.texura.agents-md.texuraplugin"
         },
         "osx-x64": {
-          "sha256": "c5bd1ece6671bb0f671a2cea9b43df42e6dc9e4a2353b4804e8c5cd34bbb1aee",
+          "sha256": "bf30c3fe454fce11abea15bbbd817cd9f08c2649ff26afbe0279b64c8b60a68a",
           "path": "packages/osx-x64/ai.texura.agents-md.texuraplugin"
         },
         "win-x64": {
-          "sha256": "5420c26ff319b9993216e7745ac1fc9d54caa977ccee01f23edb165ba5d18518",
+          "sha256": "67d60d9c1afc92babf5de0e0ba628e5489aa6cc1d9954cce1306be526b08545e",
           "path": "packages/win-x64/ai.texura.agents-md.texuraplugin"
         }
       }
@@ -95,28 +95,28 @@
     {
       "id": "ai.texura.chat.wechat",
       "name": "微信 AI 助手",
-      "version": "2.2.0+20261226.1108",
+      "version": "2.2.0+20261226.1703",
       "description": "在微信中使用 Texura 模型或 Agent，处理工具审批和提问，收发图片与文件。",
       "author": "",
       "packages": {
         "linux-arm64": {
-          "sha256": "c8acfb34c59437655e14bc73336a3527c1e7dfcbb3166e1e6a8a5958a8d1cab9",
+          "sha256": "9395b922924be36c15ddc5c193ed1585bcbf41f767a8f62228ce79e2bf6558d8",
           "path": "packages/linux-arm64/ai.texura.chat.wechat.texuraplugin"
         },
         "linux-x64": {
-          "sha256": "b4a6edc17a420fba833f3a953f0eb3848a6e522f8867a8dbea77879c40a36f62",
+          "sha256": "bb94a7d0b6f1d1b3a76573ba780656049852fa41dad52bb0ae02e728a538fcae",
           "path": "packages/linux-x64/ai.texura.chat.wechat.texuraplugin"
         },
         "osx-arm64": {
-          "sha256": "e3ba72cb422f9c9fee8b5894f2d8902174f5ecbed58e8ea635f8ac0548892923",
+          "sha256": "f8686950b2fedafaf59fb30d364888a33d4a69cb4ab9105b9a989a3fd5b2e4ae",
           "path": "packages/osx-arm64/ai.texura.chat.wechat.texuraplugin"
         },
         "osx-x64": {
-          "sha256": "7030c7d411d802f1beed3eb299c7d08df9d06f8827710e2b9fc79d7cdbe3a6a8",
+          "sha256": "cefe77b2c954251f8c8e5ee589437e41850293ab5c33f8b303f790d50cfbbb39",
           "path": "packages/osx-x64/ai.texura.chat.wechat.texuraplugin"
         },
         "win-x64": {
-          "sha256": "99c7b5d8016dfc29f15e7ba44b74231d39133a569aae09a01c356d525db97ae2",
+          "sha256": "5b6b061fec44d307f17a3141142051094cae1e9c1850ed81e2f8679dd3c257e2",
           "path": "packages/win-x64/ai.texura.chat.wechat.texuraplugin"
         }
       }
@@ -124,16 +124,16 @@
     {
       "id": "ai.texura.gallery",
       "name": "灵绘画廊",
-      "version": "1.10.4",
+      "version": "1.10.4+20261226.1703",
       "description": "创作和管理图片、视频与灵感，按会话设置生成模型。",
       "author": "",
       "packages": {
         "browser": {
-          "sha256": "b6b396dd9391101ba60213cbb2cc548515099a500ae9bcd6ad9089c8e082dec5",
+          "sha256": "cc2d91c4826794e34f66b822f2a457321c26b29dc8d7e0059f19fdddc2b10fc2",
           "path": "packages/browser/ai.texura.gallery.texuraplugin"
         },
         "win-x64": {
-          "sha256": "ea3020c137c9b92eabe7e3e11558aad32e585d67ab08673577398d58dac093ca",
+          "sha256": "8dfcf89d82f68f9f416c553d6b86bbcc36580a7608318e43b3a02900d441ab1b",
           "path": "packages/win-x64/ai.texura.gallery.texuraplugin"
         }
       }
@@ -141,28 +141,28 @@
     {
       "id": "ai.texura.memory",
       "name": "Texura记忆",
-      "version": "3.9.4+20261226.1108",
+      "version": "3.9.4+20261226.1703",
       "description": "",
       "author": "",
       "packages": {
         "linux-arm64": {
-          "sha256": "c7a00667e8e5165cece3edd1fbe6ccb1ce2c28411621388c98088fb624b21591",
+          "sha256": "bf72b3ee6ecc985bd1bf354075d755e780bb4fc141e7b4172392477da13d468c",
           "path": "packages/linux-arm64/ai.texura.memory.texuraplugin"
         },
         "linux-x64": {
-          "sha256": "9c32c0a396e462c2d1fc34efd1d47cd09a99be915e875f0398d48e635c1c9696",
+          "sha256": "ef83445fda4970ba16ae42cf5731b4f5ba45158a34ec223dfe3d62761dcf5461",
           "path": "packages/linux-x64/ai.texura.memory.texuraplugin"
         },
         "osx-arm64": {
-          "sha256": "0dec682a930a68f0b5b4974079d1510cff3758883103cced316167ac233915f4",
+          "sha256": "cb66448391221d6e87d13d808509d91d3233c5eae2bd381be878bfe051621403",
           "path": "packages/osx-arm64/ai.texura.memory.texuraplugin"
         },
         "osx-x64": {
-          "sha256": "c63c67cfc466d2b64e316a3138ccc155ffaaa6e8649c7c0e9d8de5cb865e02e9",
+          "sha256": "9e2bd48274c53eb551960f1a967f3292173e7ffd39b22cd64236c663cf81a4b4",
           "path": "packages/osx-x64/ai.texura.memory.texuraplugin"
         },
         "win-x64": {
-          "sha256": "610cf4d5e19ab296d76b6b5f69c3d4ede397c1c85fb92b5f4e83081e73633f7a",
+          "sha256": "32888ee8948702bd2552ecf908fae086c31d62fca2785d10833c82ae82e5f15b",
           "path": "packages/win-x64/ai.texura.memory.texuraplugin"
         }
       }
@@ -170,28 +170,28 @@
     {
       "id": "ai.texura.plugin-lab",
       "name": "插件模拟环境",
-      "version": "0.2.0+20261226.1108",
+      "version": "0.2.0+20261226.1703",
       "description": "",
       "author": "",
       "packages": {
         "linux-arm64": {
-          "sha256": "d834fb3d7a660a61ffc63e507130e5b119dc0e33bdf035ee38bb05bf2f7653b0",
+          "sha256": "77a2c62ec0b3c7bfadfa1980acab66bbd3a084130e10920b4e022b15c1514278",
           "path": "packages/linux-arm64/ai.texura.plugin-lab.texuraplugin"
         },
         "linux-x64": {
-          "sha256": "e9ae8e71ddfde44a51be4fd3b7d59bed0ecb24067552670c83dfe6cf514d5d2b",
+          "sha256": "0fbf0f3c2f68532240d9ec98b4f86e0d9f574046fd39569b12fd474cae4a34e0",
           "path": "packages/linux-x64/ai.texura.plugin-lab.texuraplugin"
         },
         "osx-arm64": {
-          "sha256": "de44b6361872576d5617a931f11889ccdbb56514c63664fb9a4a4ee4de6da8e0",
+          "sha256": "04dc2f2ef36562cf28fc68be32fa4014ee285edbf35f1e7d41fad12ac40d96c6",
           "path": "packages/osx-arm64/ai.texura.plugin-lab.texuraplugin"
         },
         "osx-x64": {
-          "sha256": "d0db0796a52486da4abbc91288967cf973fefaa725033a0738ba16442de79a09",
+          "sha256": "0ab5e8350e56d7e920488bc73ba35a8ecbba39b9f80301c915d981f42d1375c8",
           "path": "packages/osx-x64/ai.texura.plugin-lab.texuraplugin"
         },
         "win-x64": {
-          "sha256": "aceb8f2f8d8d17e6fc35615714e16bc9a61b5c2d7f8c9269a17f68adb7713b75",
+          "sha256": "df8f68c5c45082791d85526449dcc40fefc545302090a80c606087cf1e6a23cc",
           "path": "packages/win-x64/ai.texura.plugin-lab.texuraplugin"
         }
       }
@@ -199,28 +199,28 @@
     {
       "id": "ai.texura.plugin-store",
       "name": "Texura插件商店",
-      "version": "1.6.0+20261226.1108",
+      "version": "1.6.0+20261226.1703",
       "description": "",
       "author": "",
       "packages": {
         "linux-arm64": {
-          "sha256": "60927e779b311e6e5d9affb8c32c975360e965d1b662e1058692f84f2ed397c7",
+          "sha256": "50795edbb92a9d42d5e6b49ca9ee6f4ab92abf1344c4c85a0afd58af90e19f32",
           "path": "packages/linux-arm64/ai.texura.plugin-store.texuraplugin"
         },
         "linux-x64": {
-          "sha256": "d1477c630879fe7fce92573b6c367a7f74d26cd53017951aa8ae63fd12ba906a",
+          "sha256": "cf2d95220c95728cb96aa5c60d78b9bcc6bdd77ca5e74d7362bec75435c90003",
           "path": "packages/linux-x64/ai.texura.plugin-store.texuraplugin"
         },
         "osx-arm64": {
-          "sha256": "243084f88977182d9d6166ab88e83e257ea008e6d8df286ed5b1e6a422d26535",
+          "sha256": "9726fd5f6216496e5aecfe8df68d7a3f0c21cdedfe0111e1828ee027429ffa43",
           "path": "packages/osx-arm64/ai.texura.plugin-store.texuraplugin"
         },
         "osx-x64": {
-          "sha256": "354a70bae2e1f4a3846d91300ce9355bec78d20c76e61c57684105b5701de320",
+          "sha256": "9cdcc1ed2696120c107a3a9943f8e66aaabf92b348f6330c7ff44a6000ea7f75",
           "path": "packages/osx-x64/ai.texura.plugin-store.texuraplugin"
         },
         "win-x64": {
-          "sha256": "f69a225668ce31ce17f41447d7d31c8a13cb7e277dbdeb9e855e371c1ad9e9a4",
+          "sha256": "eac8c5ceffc307522982f9ec51932247f8eebac1de3008b08a08aa2d64b06fb7",
           "path": "packages/win-x64/ai.texura.plugin-store.texuraplugin"
         }
       }
@@ -228,28 +228,28 @@
     {
       "id": "ai.texura.rdp",
       "name": "RDP Remote Desktop",
-      "version": "1.1.1+20261111.113800",
+      "version": "1.1.1+20261226.1703",
       "description": "",
       "author": "",
       "packages": {
         "linux-arm64": {
-          "sha256": "c33783f891bd06b6ce3a524a4b6c9b7fee9b80dea5de37a5131e5060934da93e",
+          "sha256": "a8bbe653e4fea8e3d504d9de2c5c0a0b46bbe0acff9bad4d804ace3be98ac74e",
           "path": "packages/linux-arm64/ai.texura.rdp.texuraplugin"
         },
         "linux-x64": {
-          "sha256": "f34c41bd3533982e68e03b8e0841427e09b2c0112310a9bf191a35f3e7b477c8",
+          "sha256": "a185d5e94dac96e68765ea793919c1748343e3560427e3254fc95a113ba603ac",
           "path": "packages/linux-x64/ai.texura.rdp.texuraplugin"
         },
         "osx-arm64": {
-          "sha256": "ffa877ea12ad848032551c3beb0041a68b7ce0292c572517814eda2f5660059d",
+          "sha256": "c8edad30264100e561ab8c49bddd1861c1afe0e42aa6705c963b141688c4647b",
           "path": "packages/osx-arm64/ai.texura.rdp.texuraplugin"
         },
         "osx-x64": {
-          "sha256": "ce369c7ccdc4552d901f36d3c03ff7a055a84ff1029b7b97b49a149e1f1eeedc",
+          "sha256": "8315c0376a7b29e0e72b344ed136cfbbd2508d5f12a79ff26e44d6d749b26501",
           "path": "packages/osx-x64/ai.texura.rdp.texuraplugin"
         },
         "win-x64": {
-          "sha256": "859cd00b72b8e6bb0f58354ea0063ecd757a5cdef202503f6273432a15d515a6",
+          "sha256": "4d6f498ca094ffe96a09d892a94dea9851afa92721149702fd66630e6459f72d",
           "path": "packages/win-x64/ai.texura.rdp.texuraplugin"
         }
       }
@@ -257,28 +257,28 @@
     {
       "id": "ai.texura.remote",
       "name": "Remote Workspaces",
-      "version": "0.7.0+20261226.1108",
+      "version": "0.7.0+20261226.1703",
       "description": "",
       "author": "",
       "packages": {
         "linux-arm64": {
-          "sha256": "8730ec44ac324210d89c51153a94c2711ee929885ec962f399fc7787578d40db",
+          "sha256": "e5044d684bd9a94140400b93d7ba7c628a7d55b606e1062e7c9ab35e01201c74",
           "path": "packages/linux-arm64/ai.texura.remote.texuraplugin"
         },
         "linux-x64": {
-          "sha256": "1b32ffc7cde7d6eaa18a99eb2a59400ae1d8a52c9e7c7dbd2a8e5c668c517618",
+          "sha256": "7e09b459331847ff93a4940582eba0ad6194b4d65744c88125d1899dfe6765c7",
           "path": "packages/linux-x64/ai.texura.remote.texuraplugin"
         },
         "osx-arm64": {
-          "sha256": "0d9caa4be8bc1d9df284fbab56d0698158c28c5a21a768cafa493328f551494c",
+          "sha256": "4404b12dc5ae1b6bab608a9a868cad7562042e99c8c6cd64b3600f61e858a740",
           "path": "packages/osx-arm64/ai.texura.remote.texuraplugin"
         },
         "osx-x64": {
-          "sha256": "5677aff458756a803bdd0e1d82032ce9749e1e4aa94dc3ac2a43faefba8a8053",
+          "sha256": "b74b8e318db7739fd3b20a457f3e6b656d3c05fe01246cb16c52367af2bb9679",
           "path": "packages/osx-x64/ai.texura.remote.texuraplugin"
         },
         "win-x64": {
-          "sha256": "d91896364a2d43fa54603d0e4d718c79a1cc024415fe17258fb5b0740d5a1457",
+          "sha256": "3b2fe13f364890685db4abadc20251181f56b7a1ca42071148efa06ef9788902",
           "path": "packages/win-x64/ai.texura.remote.texuraplugin"
         }
       }
@@ -286,32 +286,32 @@
     {
       "id": "ai.texura.resources",
       "name": "资源管理器",
-      "version": "1.1.0+20261226.1108",
+      "version": "1.1.0+20261226.1703",
       "description": "浏览本地会话资源和已注册工作区文件，预览、下载并查看来源。",
       "author": "",
       "packages": {
         "browser": {
-          "sha256": "f5f1225d99d2e604656759866073f6f8047fab90dacae724b8ac2c6d3859e797",
+          "sha256": "c9140ca88945593ed28d827e2b59ead74a1b61f674b93687b9bb479552628580",
           "path": "packages/browser/ai.texura.resources.texuraplugin"
         },
         "linux-arm64": {
-          "sha256": "472840abc7ebb4fb98b2d61f41cbc8d4d954a72694f57dccdbd9499c5dc69697",
+          "sha256": "d7bcdeb81f1780b880480608a2b31685d795ff90b885bc54a6e24e8aae878d19",
           "path": "packages/linux-arm64/ai.texura.resources.texuraplugin"
         },
         "linux-x64": {
-          "sha256": "dcdcddb5800e5ed3af62afad247cf88fd4275f9c6724277250384515f56c70bb",
+          "sha256": "7c98336cde0645c6653814f1c6bb957d1d2d5a45c2c55ad001a4d32d473f1c5a",
           "path": "packages/linux-x64/ai.texura.resources.texuraplugin"
         },
         "osx-arm64": {
-          "sha256": "c14a7e3978df195237b1fc0b1fb594469f2ac4abd42ec02a211a5beb88a59403",
+          "sha256": "0d0d87ee31add0406383e1cb1c7a0715ee1950b8d5939e9ed84584b88cf4bb51",
           "path": "packages/osx-arm64/ai.texura.resources.texuraplugin"
         },
         "osx-x64": {
-          "sha256": "508f8ad0ff4ed5a611f4088d0071476eda148762ae485c82432d68e7d49784a6",
+          "sha256": "d83c76263b3a0f5e24b5e3e0e7c8e1e327e65ddf91ea1596997f8a9239a40372",
           "path": "packages/osx-x64/ai.texura.resources.texuraplugin"
         },
         "win-x64": {
-          "sha256": "1c9ecfaa9617988a132afdfb2e7f170cd57f85d93acc78c3cb21d132b7c2169f",
+          "sha256": "0161e3b322cc0a3b4deb60363325f1ad67c2ada0abb7130c085dd0a70c797e6d",
           "path": "packages/win-x64/ai.texura.resources.texuraplugin"
         }
       }
@@ -319,36 +319,36 @@
     {
       "id": "ai.texura.sculta",
       "name": "Sculta 3D 建模",
-      "version": "1.3.0+desktop.1",
+      "version": "1.3.0+desktop.20261226.1703",
       "description": "在对话中创建、检查和修改三维模型，旋转、缩放查看自动更新的 3D 预览，导出 CAD 与 3D 打印文件，转换已有模型和矢量轮廓。内含 Sculta 建模技能。",
       "author": "",
       "packages": {
         "browser": {
-          "sha256": "99305c8563abb2ad59da93cee8fb8400e3bd93f06c90deb055f42a92adaecb5e",
+          "sha256": "f2f95a2181a78e6f81f08d45ec2f48b1ad7e6b81ecfcfe17e16b6b916eb83225",
           "path": "packages/browser/ai.texura.sculta.texuraplugin"
         },
         "linux-arm64": {
-          "sha256": "929680738b7d8aa5bd53d43f4c9a8b54f85d4208956a923a1b8bf993d30feb55",
+          "sha256": "dfadb6129479d080e2df067e4443dc71b169962bda33c6d394fc063bccbe34df",
           "path": "packages/linux-arm64/ai.texura.sculta.texuraplugin"
         },
         "linux-x64": {
-          "sha256": "12db0c2fa7ca5d56dc2f357ffae0756db3e88f94595242c398aeb5722ec0273a",
+          "sha256": "3a49d1a4aff646735159a382b7d0f6bb6e5026ee19d9e21a8f82c2d689defa26",
           "path": "packages/linux-x64/ai.texura.sculta.texuraplugin"
         },
         "osx-arm64": {
-          "sha256": "6a6d289b456cd6526c8957844d1eea6475413129e0b72ac9e92eda256f3e7bab",
+          "sha256": "0bafdd78a73ebaeac1096665e878f4328ac66506341af0d44d5f9372c98af9a3",
           "path": "packages/osx-arm64/ai.texura.sculta.texuraplugin"
         },
         "osx-x64": {
-          "sha256": "446605d64efac922d14b86c9ec5590974a1211b5177e2c6100a04221e070da56",
+          "sha256": "87164f994322569cc532bc20760083d9b99c2599fa7418eb7e63f2ca821350b2",
           "path": "packages/osx-x64/ai.texura.sculta.texuraplugin"
         },
         "win-arm64": {
-          "sha256": "529e7b87fb5882d4ad33d3c563f2ac8f30852caf3487e281862302eac82b3518",
+          "sha256": "2065bd3897748bea800412b03da3a5ad16a94c32b848a663904a1b15f0eccef6",
           "path": "packages/win-arm64/ai.texura.sculta.texuraplugin"
         },
         "win-x64": {
-          "sha256": "dfddfeeec0ddb30bd5209d8b9c1292d0026eaa9a407ae6d9d3e9df536c14650a",
+          "sha256": "2e7ed81f6beb0c896b3250bbf566c96ee18fff650a263ecdc183e35e4c508c09",
           "path": "packages/win-x64/ai.texura.sculta.texuraplugin"
         }
       }
@@ -356,28 +356,28 @@
     {
       "id": "ai.texura.secure-connect",
       "name": "安全远程连接",
-      "version": "0.2.8+20261111.113800",
+      "version": "0.2.8+20261226.1703",
       "description": "",
       "author": "",
       "packages": {
         "linux-arm64": {
-          "sha256": "a5b013bef989ad910453e64b1d871c0297ce07538b8ada4d6cf964efd895f403",
+          "sha256": "d15b0225686127738d90eab2fdca9ffb7b984d3d2e4ef3afc3e1f3c7a2a8cf48",
           "path": "packages/linux-arm64/ai.texura.secure-connect.texuraplugin"
         },
         "linux-x64": {
-          "sha256": "8f3eb78e0e5d794b83ae4cdfab2fdaaa3c180f115f538f5d44021c5ef877a626",
+          "sha256": "70debc28979cba33a11e2b1c92a2b5599f5c13839cf046bb5cb1f4b6b48dd120",
           "path": "packages/linux-x64/ai.texura.secure-connect.texuraplugin"
         },
         "osx-arm64": {
-          "sha256": "7bcf1a3a91ef59f41d84d1efdf7376c8cf64c1cf8b77df72b5b9135af1d6ea88",
+          "sha256": "792ff0e4ac5b00aaed2d44b4c8ae0bfd7be4a5b40842748f83bd19128f2bafab",
           "path": "packages/osx-arm64/ai.texura.secure-connect.texuraplugin"
         },
         "osx-x64": {
-          "sha256": "3391811b96812c5197a844c475f2db4a803110178b799b06cd225584356ae79b",
+          "sha256": "3b3c0aa2eef1e08003df5938e559a9031019b5dce6384b6406e501e55aeb0e5f",
           "path": "packages/osx-x64/ai.texura.secure-connect.texuraplugin"
         },
         "win-x64": {
-          "sha256": "9aada7726c37d18dc66943ea35de000bc3dc710f83c04071c926a665e5f8967e",
+          "sha256": "ef348851091a3d2c7b6819c9634ffbf0e1b3b6af19f2c12dfd5164db8a8cb655",
           "path": "packages/win-x64/ai.texura.secure-connect.texuraplugin"
         }
       }
@@ -385,28 +385,28 @@
     {
       "id": "ai.texura.skills",
       "name": "Agent Skills",
-      "version": "1.9.0+20261226.1108",
+      "version": "1.9.0+20261226.1703",
       "description": "",
       "author": "",
       "packages": {
         "linux-arm64": {
-          "sha256": "a3250e91bb74f062edf7d157052843e30fa08b8318bf7b38b18839013d322aac",
+          "sha256": "5c590370f60811b342c555d50de90bf88214f7395caf70e287fd72871ee4d0d0",
           "path": "packages/linux-arm64/ai.texura.skills.texuraplugin"
         },
         "linux-x64": {
-          "sha256": "a75a4d550f55fec009d7142c80269c407fcdba77c903bedbe6d19afe8a4d1550",
+          "sha256": "6efee4364223c3e4558447be7c922ed53152a8d5a052dca0e4f4cbeb8dc681bd",
           "path": "packages/linux-x64/ai.texura.skills.texuraplugin"
         },
         "osx-arm64": {
-          "sha256": "3ea19a9b616809eb8e825c39cee194aea2a0d850ea5178b1714a87717da55d5b",
+          "sha256": "295679a18df60fb875628f775406becee93c1479d73171e0aa96e9dc78503edf",
           "path": "packages/osx-arm64/ai.texura.skills.texuraplugin"
         },
         "osx-x64": {
-          "sha256": "cb2d2be023e7e2ad8fa0c61eaa32aeb07862614adac6107b6a2eb081f0c2f87b",
+          "sha256": "a8d9b570701f0336351178fc17470755f1df6426b049fdc5e6a55b44e088c4d7",
           "path": "packages/osx-x64/ai.texura.skills.texuraplugin"
         },
         "win-x64": {
-          "sha256": "fcf70a7dd68815888fcce4e6539274a58f9e10125e23cdfcfb74ca1777b58595",
+          "sha256": "467a61cbf1e2e1e6c28bc75c4b24f94f61d1f5ed3c689d76cf03e58283a9049a",
           "path": "packages/win-x64/ai.texura.skills.texuraplugin"
         }
       }
@@ -414,69 +414,69 @@
     {
       "id": "texura.mcp",
       "name": "MCP",
-      "version": "1.1.8",
+      "version": "1.1.8+20261226.1703",
       "description": "",
       "author": "",
       "packages": {
+        "browser": {
+          "sha256": "d87b926dd0c6c5391548f4dbea71e5dd6a780f1381a9920629c7d66b23a00c55",
+          "path": "packages/browser/texura.mcp.texuraplugin"
+        },
         "linux-arm64": {
-          "sha256": "c19664a8f2b8df7137936fa73a2424d70f5b8de5ac0b62536b216d5b18e0b6c1",
+          "sha256": "5a38f58fb3626e92fe947c5cc6a270ec5d183413862fc1561eb47215228445a6",
           "path": "packages/linux-arm64/texura.mcp.texuraplugin"
         },
         "linux-x64": {
-          "sha256": "0f08bfea68eaa8421c3aab8ae5c536d5388c34e126d4782549b3a08034779d01",
+          "sha256": "3c899b62a62d32e5c9bc5acd6802f425b8845e56055204168b357d9c905d8c4c",
           "path": "packages/linux-x64/texura.mcp.texuraplugin"
         },
         "osx-arm64": {
-          "sha256": "620f3151ec3935d0b95100516411515bd3399faff9c48b0665302463676744fe",
+          "sha256": "49e2126bdaf2072a0005b3860bd31919f95afec61460bcd961acabe5dc3029c9",
           "path": "packages/osx-arm64/texura.mcp.texuraplugin"
         },
         "osx-x64": {
-          "sha256": "f4b77b81b35c5625ec8c46d8502868983e959c8208111daf01b51f908fc7ea33",
+          "sha256": "12a77a7b62d92709e5740d799b0fb2c00e90667d9a2fffc22a2c953da5fc2c45",
           "path": "packages/osx-x64/texura.mcp.texuraplugin"
         },
         "win-arm64": {
-          "sha256": "b69effa7a8641e6a2c0320fe3b3be206ee82d131d88f05470927c61b426de5a2",
+          "sha256": "abe1a302271a9ce6d02e1983466eb110206a946c5e80c471a0fe29c40805ba1b",
           "path": "packages/win-arm64/texura.mcp.texuraplugin"
         },
         "win-x64": {
-          "sha256": "8a0d313abfdea670d36ac2e24acfaad644ffd6813fa1a892bb529c23ef90be50",
+          "sha256": "861deef00e6ddfcf5e6550750c2e3b1d6770dad5c827945115f1f53af567d247",
           "path": "packages/win-x64/texura.mcp.texuraplugin"
-        },
-        "browser": {
-          "sha256": "0ede337af5bd3efe7454325d36ef159476986dd8ba5f6cd5d4ae6342e4ac907c",
-          "path": "packages/browser/texura.mcp.texuraplugin"
         }
       }
     },
     {
       "id": "texura.search",
       "name": "Texura 搜索",
-      "version": "1.2.2+20261226.1108",
+      "version": "1.2.2+20261226.1703",
       "description": "",
       "author": "",
       "packages": {
         "browser": {
-          "sha256": "909e2f2b30fcdd5b803b6eebf68f370349b8f1496dfefc936752ca6c9872555e",
+          "sha256": "f9ea1e46b2c9f4756016ded6aed34ae77d9b42aac84b823fef82dd6ac38e060d",
           "path": "packages/browser/texura.search.texuraplugin"
         },
         "linux-arm64": {
-          "sha256": "c01867716d02011be36e2c9d77bbeac0c088a10e87aea16ea32f00b85cc6e074",
+          "sha256": "c5958aaad0c1c4ec9370fdc68eacd802fd3bb87d629f2f13a0d301b7926223ee",
           "path": "packages/linux-arm64/texura.search.texuraplugin"
         },
         "linux-x64": {
-          "sha256": "141de68154f7dc6f938131adffa2cf2ae7033b7d65fd26c00daed200a4857f66",
+          "sha256": "2dc5f776727f455be636dfb37e11fccd23c15ac8ed2817dab76107f6c18f9109",
           "path": "packages/linux-x64/texura.search.texuraplugin"
         },
         "osx-arm64": {
-          "sha256": "51e794bc8236d30f3c9652baa94148351cc89905c5d2bcab6e0956379e380737",
+          "sha256": "cd9c51a7dcbc16a47e9fe9f92fab9b3b0c3f2bfbebd5a4c05f7e549a3f4164c6",
           "path": "packages/osx-arm64/texura.search.texuraplugin"
         },
         "osx-x64": {
-          "sha256": "0426804974589180a0e84f2c6aac040d9673eaaca1245040b556977a61cce3eb",
+          "sha256": "42ee667c2eac4843c92ea1c2f784782b79318765ea9316624af1fb7d51064d4f",
           "path": "packages/osx-x64/texura.search.texuraplugin"
         },
         "win-x64": {
-          "sha256": "911b9be893263a3fc7939e4861520bdc0b6e4953252edaf6af022b4cac5003ba",
+          "sha256": "8613f8ea83f2cee7a3fb8dfc38e8f48bbdc330d5c7d120b8e59e29a9c8b99505",
           "path": "packages/win-x64/texura.search.texuraplugin"
         }
       }
