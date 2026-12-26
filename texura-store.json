@@ -93,6 +93,27 @@
       }
     },
     {
+      "id": "ai.texura.channels",
+      "name": "协作频道",
+      "version": "0.16.0+20261226.1703",
+      "description": "局域网图文频道、个人助手与本机授权的协作任务。",
+      "author": "",
+      "packages": {
+        "linux-x64": {
+          "sha256": "dcbd3564286239519116c9f1a87c3a67b46e1aefeeed3a65343ebba09bdb3cfe",
+          "path": "packages/linux-x64/ai.texura.channels.texuraplugin"
+        },
+        "osx-arm64": {
+          "sha256": "1bc5d34bad557351e56bc21b7eda40498d9090f5c27364ffee9e04e8d5409d82",
+          "path": "packages/osx-arm64/ai.texura.channels.texuraplugin"
+        },
+        "win-x64": {
+          "sha256": "8af9dbaba08748b18c3423f042ea818cd8747b81b9d7a9f97142fe72fbf43797",
+          "path": "packages/win-x64/ai.texura.channels.texuraplugin"
+        }
+      }
+    },
+    {
       "id": "ai.texura.chat.wechat",
       "name": "微信 AI 助手",
       "version": "2.2.0+20261226.1703",
@@ -118,6 +139,32 @@
         "win-x64": {
           "sha256": "5b6b061fec44d307f17a3141142051094cae1e9c1850ed81e2f8679dd3c257e2",
           "path": "packages/win-x64/ai.texura.chat.wechat.texuraplugin"
+        }
+      }
+    },
+    {
+      "id": "ai.texura.computer-use",
+      "name": "Computer Use · 电脑控制",
+      "version": "1.22.0+20261226.1703",
+      "description": "通过 Windows 可见界面的语义组件树、Cua 窗口树或原始 UIA 元素树，为当前会话提供电脑控制和批量内容抓取。",
+      "author": "",
+      "packages": {
+        "win-x64": {
+          "sha256": "d2a07565d0e90e2a322b1c6b9ff9c1174db2a2e767a32dd28ff4715bbbd48015",
+          "path": "packages/win-x64/ai.texura.computer-use.texuraplugin"
+        }
+      }
+    },
+    {
+      "id": "ai.texura.dsh",
+      "name": "DeepSeek Harness",
+      "version": "0.3.1",
+      "description": "在 Texura 会话中运行 DeepSeek Harness，使用选中的模型、会话历史和获准工具。",
+      "author": "",
+      "packages": {
+        "win-x64": {
+          "sha256": "7996e1cc1ecbe2c76d98c5f72c425e1885f85693c40e1ffb65eef0e3879a0570",
+          "path": "packages/win-x64/ai.texura.dsh.texuraplugin"
         }
       }
     },
@@ -164,6 +211,19 @@
         "win-x64": {
           "sha256": "32888ee8948702bd2552ecf908fae086c31d62fca2785d10833c82ae82e5f15b",
           "path": "packages/win-x64/ai.texura.memory.texuraplugin"
+        }
+      }
+    },
+    {
+      "id": "ai.texura.pi",
+      "name": "pi 运行时",
+      "version": "1.9.1",
+      "description": "通过 pi 运行 Agent，使用 Texura 会话选中的模型和工具。",
+      "author": "",
+      "packages": {
+        "win-x64": {
+          "sha256": "0f185712105fd975b4ff572880fcaac0eb34e89428b41af8b0aa62b306e6a7c7",
+          "path": "packages/win-x64/ai.texura.pi.texuraplugin"
         }
       }
     },
