@@ -230,28 +230,28 @@
     {
       "id": "ai.texura.plugin-lab",
       "name": "插件模拟环境",
-      "version": "0.2.0+20261226.1703",
+      "version": "0.2.0+20261226.1744",
       "description": "",
       "author": "",
       "packages": {
         "linux-arm64": {
-          "sha256": "77a2c62ec0b3c7bfadfa1980acab66bbd3a084130e10920b4e022b15c1514278",
+          "sha256": "26cfd9e8222b931001395a5eae0ae81c6fbecf32efa4d755291928807adfc2c7",
           "path": "packages/linux-arm64/ai.texura.plugin-lab.texuraplugin"
         },
         "linux-x64": {
-          "sha256": "0fbf0f3c2f68532240d9ec98b4f86e0d9f574046fd39569b12fd474cae4a34e0",
+          "sha256": "43f8bce54b48f4035e767ecf1bebfc788e70f8dee573291605dfb8cefe543bd2",
           "path": "packages/linux-x64/ai.texura.plugin-lab.texuraplugin"
         },
         "osx-arm64": {
-          "sha256": "04dc2f2ef36562cf28fc68be32fa4014ee285edbf35f1e7d41fad12ac40d96c6",
+          "sha256": "16947bbec61db3107b8b04014f351526cd1c9d09397281f2d67180175888431e",
           "path": "packages/osx-arm64/ai.texura.plugin-lab.texuraplugin"
         },
         "osx-x64": {
-          "sha256": "0ab5e8350e56d7e920488bc73ba35a8ecbba39b9f80301c915d981f42d1375c8",
+          "sha256": "22f8af4909481991b19e7dbe3141109d7e6e589552aa1e1cd63a754ae4b9fe41",
           "path": "packages/osx-x64/ai.texura.plugin-lab.texuraplugin"
         },
         "win-x64": {
-          "sha256": "df8f68c5c45082791d85526449dcc40fefc545302090a80c606087cf1e6a23cc",
+          "sha256": "027ec57946da12156b767bed1e16cabe826e215a7dc9ec9e44d91a7d5af6d25b",
           "path": "packages/win-x64/ai.texura.plugin-lab.texuraplugin"
         }
       }
